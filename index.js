@@ -94,9 +94,83 @@
 // let odamlar2= odamlar.sort((a,b)=> b.yosh-a.yosh);
 
 
-let sonlar = [12, 5, 96, 130, 44, 48, 33, 90,]
-rson = sonlar.filter((a) => a%3==0 && a%4==0)
-console.log(sonlar.map((a) => a**2))
+// let sonlar = [12, 5, 96, 130, 44, 48, 33, 90,]
+// rson = sonlar.filter((a) => a%3==0 && a%4==0)
+// console.log(sonlar.map((a) => a**2))
+//   let person={
+//     name:"John",
+//     age:30,
+//     city:"New York"
+//   };
+//   console.log(person);
+//   for( let i in person){
+//     console.log(`${i}: ${person[i]}     `)  }
+// let meva=['olma','banan','anor','shaftoli']
+// console.log(meva);
+// for(let i in meva){
+//     console.log(`${i}: ${meva[i]}     `)}
+  
+//   let car = {
+//     brand: "Toyota",
+//     model: "Camry",
+//     year: 2020
+//   };
+//   console.log(car);
+//   let keys=[]
+//     for(let key in car){
+//         keys.push(key)
+//     }
+
+//   console.log(keys)
+    // let values=[]
+    //     for(let key in car){
+    //         values.push(car[key])
+    //     }
+    
+    // console.log(values) 
+    // let mashinalar={
+    //     model:"Gentra",
+    //     rang:"oq",
+    //     narh:15000,
+    // }
+    // for( let x in meva){
+    //     console.log(x) }
+    // for( let x of meva){
+    //     console.log(x) }
 
 
+    // let a="javascript"
+    // for( let x of a){
+    //     console.log(x) }
+
+
+    // let s=['a','b','c','d','e','f','g', 'h']
+    // console.log(s)
+    // let a=[]
+    // for(let x in s){
+    //     if(x % 3==0 && x!=0){
+    //         a.push(s[x])
+            
+    //     }
+            
+            
+    //      } 
+    //      console.log(a)
+
+
+    let person={
+    ism:"John",fam:"Doe",yosh:25,manzil:"New York",boy:180,razmer:50, ish:"developer",millat:"american"
+
+    }
+    let keys=[]
+    for(let key in person){
+        keys.push(key)
+    }
+    console.log(keys)   
+    let m=[]
+    for(let y in keys)
+        if(y%2==0 && y!=0){
+            m.push(person[keys[y]])
+    }
+    console.log(m)
 
