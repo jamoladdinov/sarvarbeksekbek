@@ -158,19 +158,149 @@
     //      console.log(a)
 
 
-    let person={
-    ism:"John",fam:"Doe",yosh:25,manzil:"New York",boy:180,razmer:50, ish:"developer",millat:"american"
+    // let person={
+    // ism:"John",fam:"Doe",yosh:25,manzil:"New York",boy:180,razmer:50, ish:"developer",millat:"american"
 
-    }
-    let keys=[]
-    for(let key in person){
-        keys.push(key)
-    }
-    console.log(keys)   
-    let m=[]
-    for(let y in keys)
-        if(y%2==0 && y!=0){
-            m.push(person[keys[y]])
-    }
-    console.log(m)
+    // }
+    // let keys=[]
+    // for(let key in person){
+    //     keys.push(key)
+    // }
+    // console.log(keys)   
+    // let m=[]
+    // for(let y in keys)
+    //     if(y%2==0 && y!=0){
+    //         m.push(person[keys[y]])
+    // }
+    // console.log(m)
+//     let i = 0
+// while(i<10){  
+    
+//     console.log(i)
 
+//   i++
+// }
+// let i = 0
+// while(i<10){
+    // i++
+    // if(i%2==0 ){
+//    /     console.log(i)
+    // }
+
+// }
+// function arif(n){
+//     let summa=0;
+//     let tt=[]
+//     for(let i=1; i<=n; i++){
+//          x=Number(promt(`${i} - raqam = `))
+
+//         summa+=x
+//         tt.push(x)
+//     }
+//     return ` ${tt} sonlarning o'rta arifmetiki ${summa/n} ga teng`
+    
+// }
+// console.log(arif(Number(prompt(`n=`))))
+
+// 16.12.25
+
+
+// let  sum =0 ,i=1;
+// do{
+//     sum=sum+i;
+//     i++
+// }
+// while(i<=10);
+// console.log(sum+)
+// let number;
+// while(number!==1233){
+//     number=parseInt(prompt('parolni kiriting'))
+// }
+// console.log('end')
+
+
+// let son=12345;
+// let teskari=0
+// while(son>0){
+//     let oxirgison= son%10
+//     teskari=teskari*10 +oxirgison
+//     son=Math.floor(son/10)
+// }
+  
+// console.log(teskari)
+
+
+// function salomber(){
+//     console.log('salooom !!!!')
+// }
+// // salomber();
+// // salomber();
+// // salomber();
+// // salomber();
+// function SalomUser(ism, fam){
+//     console.log(`salom ${ism}${fam} Saytimizga hush kelibsiz!!!`)
+//     SalomUser('Aslbek,Jamoladdinov')
+// }
+// //  SalomUser('Aslbek','Jamoladdinov')
+ 
+// function kvadrat(n){
+//     return n*n
+// }
+// console.log(kvadrat(4)+kvadrat(5))
+
+
+// function summa(n){
+//     let box=0;
+//     for(let i=1; i<=n; i++){
+//         box=box+i
+//     }
+//         return console.log(`1dan ${n} gachin raqamlar yigindisi ${box}ga teng`)
+       
+
+// }
+// summa(10)
+// function summa(n){
+//     let box=1;
+//     for(let i=1; i<=n; i++){
+//         box=box*i
+//     }
+//         return console.log(`1dan ${n} gachin raqamlar yigindisi ${box}ga teng`)
+       
+
+// }
+// summa(10)
+// function summa(n){
+//     let box=0;
+//     for(let i=1; i<=n; i++){
+//         box=box=n
+//     }
+//     box=box/n
+//         return console.log(`1dan ${n} gachin raqamlar yigindisi ${box}ga teng`)
+       
+
+// }
+// summa(100)
+// function summa(n){
+//     let box=1;
+//     for(let i=1; i<=n; i++){
+//         box=box=i
+//         y=Number(prompt(`${i - son=}`))
+//     }
+//         return console.log(`1dan ${n} gachin raqamlar yigindisi ${box}ga teng`)
+       
+
+// }
+// summa(10)
+
+// function arif(x){
+//     let ns=[]
+//     let box=0;
+//     for(let i=i; i<=x; i++){
+//         y=Number(prompt(`${i}-raqam =`))
+//         box=box+y;
+//         ns.push(y)
+//     }
+//     return console.log(`${ns} raqamlarning orta arifmetiki ${box/x}`)
+// }
+// let a=Number(prompt('a='))
+// arif(a)
